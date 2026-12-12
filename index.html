@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,20 +21,20 @@
             --bg-card: #ffffff;
             --bg-nav: rgba(255, 255, 255, 0.85);
             
-            --primary: #7c3aed;         /* Electric Violet */
+            --primary: #7c3aed;
             --primary-dark: #5b21b6;
             --primary-light: #f3e8ff;
             
-            --accent-pink: #ec4899;     /* Vivid Pink */
+            --accent-pink: #ec4899;
             --accent-pink-light: #fce7f3;
             
             --gradient-main: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
             --gradient-subtle: linear-gradient(135deg, #faf5ff 0%, #fdf2f8 100%);
             --gradient-text: linear-gradient(135deg, #4c1d95 0%, #be185d 100%);
             
-            --text-main: #0f172a;       /* Deep Slate */
-            --text-body: #334155;       /* Charcoal Slate */
-            --text-muted: #64748b;      /* Cool Grey */
+            --text-main: #0f172a;
+            --text-body: #334155;
+            --text-muted: #64748b;
             
             --border: #e2e8f0;
             --border-highlight: rgba(124, 58, 237, 0.2);
@@ -266,22 +267,19 @@
             box-shadow: 0 8px 16px -4px rgba(124, 58, 237, 0.3);
         }
 
-        /* =============================================
-           GAYA KHAS UNTUK FOTO ANGGOTA (HADIRAH)
-           Bingkai lebih besar, kemas & seimbang
-           ============================================= */
+        /* Group Member Photos */
         .member-photo {
-            width: 120px;                       /* Saiz lebih besar supaya tidak kecil sangat */
-            height: 120px;                      /* Kekalkan nisbah 1:1 */
-            border-radius: 50%;                 /* Bulat sempurna */
-            object-fit: cover;                  /* Elak gambar terpesong */
-            object-position: center top;        /* Fokus ke bahagian muka */
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
             display: block;
-            margin: 0 auto 1.25rem;             /* Tengah & jarak bawah */
-            border: 4px solid #ffffff;          /* Bingkai putih tebal */
+            margin: 0 auto 1.25rem;
+            border: 4px solid #ffffff;
             box-shadow:
-                0 0 0 3px rgba(124, 58, 237, 0.25),   /* Outer ring halus */
-                0 10px 22px rgba(124, 58, 237, 0.18); /* Bayang lembut */
+                0 0 0 3px rgba(124, 58, 237, 0.25),
+                0 10px 22px rgba(124, 58, 237, 0.18);
             background: var(--gradient-subtle);
             transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
                         box-shadow 0.35s ease;
@@ -294,8 +292,6 @@
                 0 14px 28px rgba(236, 72, 153, 0.28);
         }
 
-        /* Pastikan teks dalam card Hadirah kekal sejajar tengah
-           supaya seimbang dengan avatar bulat */
         .member-card:has(.member-photo) {
             align-items: center;
             text-align: center;
@@ -504,7 +500,6 @@
             font-weight: 600;
             font-size: 0.9rem;
             box-shadow: var(--shadow-sm);
-            transition: all 0.25s ease;
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -600,7 +595,6 @@
                 gap: 0.5rem;
             }
 
-            /* Saiz foto kekal kemas pada skrin kecil */
             .member-photo {
                 width: 100px;
                 height: 100px;
@@ -639,7 +633,8 @@
             </div>
 
             <div class="grid-members">
-                <!-- Member 1: Nur Hadirah (Menggunakan Foto) -->
+
+                <!-- Member 1 -->
                 <div class="member-card">
                     <img src="hadirah.jpeg" alt="Nur Hadirah binti Khairi Affendi" class="member-photo">
                     <h3>Nur Hadirah binti Khairi Affendi</h3>
@@ -671,6 +666,7 @@
                         <i class="fa-solid fa-check-circle" style="color: var(--primary);"></i> Managed UI security validations and GitHub Pages integration.
                     </div>
                 </div>
+
             </div>
         </div>
     </header>
@@ -679,16 +675,31 @@
     <section id="projects">
         <div class="container">
             <h2>Project Overview</h2>
+
             <div class="project-card">
+
                 <h3 style="margin-bottom: 0.75rem; color: var(--text-main); font-size: 1.5rem;">
-                    <i class="fa-solid fa-lock" style="color: var(--primary);"></i> Project: Secure Application Suite
+                    <i class="fa-solid fa-lock" style="color: var(--primary);"></i>
+                    Project: EduCampus Academic Portal &amp; Grade Roster Engine
                 </h3>
-                <p style="margin-bottom: 1.5rem; color: var(--text-body);">
-                    <strong>Problem Statement:</strong> Modern software systems are vulnerable to common security exploits like SQL Injection and unvalidated user inputs. This project demonstrates how identifying insecure code snippets and applying defensive programming techniques mitigates risk and protects user data.
+
+                <p style="margin-bottom: 1rem; color: var(--text-body);">
+                    <strong>Case Study 3:</strong> EduCampus is an integrated academic portal designed for students and lecturers to access academic services, participate in forum discussions, submit assignments and manage student grade records.
                 </p>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">
+
+                <p style="margin-bottom: 1rem; color: var(--text-body);">
+                    <strong>Problem Statement:</strong> The original EduCampus system described in Case Study 3 contains six security vulnerabilities: Stored Cross-Site Scripting (XSS), Session Fixation and No Session Timeout, Unsafe File Upload and Path Traversal, Stack-Trace Disclosure and Log Forging, SQL Injection, and Hard-Coded Database Credentials. These vulnerabilities can compromise sensitive academic information, user accounts and system integrity.
+                </p>
+
+                <p style="margin-bottom: 1.5rem; color: var(--text-body);">
+                    <strong>Project Objective:</strong> This project aims to identify, analyse and demonstrate the six security flaws by comparing vulnerable and secure versions of the EduCampus system. Secure programming techniques are applied to address these weaknesses and improve the confidentiality, integrity and availability of the system.
+                </p>
+
+                <!-- Replace with your existing GitHub repository link -->
+                <a href="https://github.com/dyanaUKM/EduCampus-Group7-CIMUT.git" target="_blank" rel="noopener noreferrer" class="btn">
                     <i class="fa-brands fa-github"></i> View Source Code on GitHub
                 </a>
+
             </div>
         </div>
     </section>
@@ -702,14 +713,14 @@
                 <!-- Case 1 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 1 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/65bwHmQiOPA" title="Flaw 1: Stored XSS in the Forum" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-key"></i> Case 1: Login Test Vulnerability</h3>
+                        <h3><i class="fa-solid fa-key"></i> Flaw 1: Stored XSS in the Forum</h3>
                         <p class="desc">Demonstrating insecure authentication mechanisms and implementing password hash validation.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Implementing strong hash verification prevented basic authentication bypasses. Understanding credential protection in the login workflow emphasized the importance of secure session management.
+                            Through the EduCampus forum, we learned how unsafe comments can affect other users. This flaw helped us understand the importance of HTML output encoding and how it prevents malicious scripts from being executed when comments are displayed.
                         </div>
                     </div>
                 </div>
@@ -717,14 +728,14 @@
                 <!-- Case 2 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 2 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/8GqM8-dCgC8" title="Flaw 2: Session Fixation and No Session Timeout" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-filter"></i> Case 2: Data Validation Fix</h3>
+                        <h3><i class="fa-solid fa-filter"></i> Flaw 2: Session Fixation and No Session Timeout</h3>
                         <p class="desc">Remediating unvalidated user input fields to avoid parameter tampering.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Validating input types on both client and server sides prevented malformed inputs from reaching core services. This reinforcement highlighted input sanitization as a primary line of defense.
+                            We learned that protecting user accounts requires more than just a secure login. This flaw helped us understand why session IDs should be regenerated after login and why inactive sessions should expire to reduce unauthorized access.
                         </div>
                     </div>
                 </div>
@@ -732,14 +743,14 @@
                 <!-- Case 3 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 3 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/psKLDfGh7qA" title="Flaw 3: Unsafe File Upload and Path Traversal" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-user-shield"></i> Case 3: Data Access Control</h3>
+                        <h3><i class="fa-solid fa-user-shield"></i> Flaw 3: Unsafe File Upload and Path Traversal</h3>
                         <p class="desc">Fixing unauthorized object access vulnerabilities in data transactions.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Enforcing strict Role-Based Access Control (RBAC) ensured users could only query their allowed data. This fix showed how authorization checks prevent privilege escalation risks.
+                            Through the assignment submission feature, we learned that accepting files without proper validation can put the system at risk. This flaw helped us understand the importance of restricting file types, validating filenames and keeping uploaded files in a secure location.
                         </div>
                     </div>
                 </div>
@@ -747,14 +758,14 @@
                 <!-- Case 4 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 4 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/-f7ENCWWabQ" title="Flaw 4: Stack-Trace Disclosure and Log Forging" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-database"></i> Case 4: SQL Injection Mitigation</h3>
+                        <h3><i class="fa-solid fa-database"></i> Flaw 4: Stack-Trace Disclosure and Log Forging</h3>
                         <p class="desc">Replacing raw concatenated SQL queries with parameterized statements.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Utilizing prepared statements neutralized SQL Injection vectors completely. Learning to decouple query logic from data input was key to maintaining database integrity.
+                            We learned that detailed error messages can reveal sensitive system information and unsafe logging can make audit records unreliable. This flaw helped us understand how generic error messages and proper log validation can improve system security.
                         </div>
                     </div>
                 </div>
@@ -762,14 +773,14 @@
                 <!-- Case 5 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 5 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/3-qCbZwD4Ss" title="Flaw 5: SQL Injection in Grade Analytics" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-bug"></i> Case 5: Secure Error Handling</h3>
+                        <h3><i class="fa-solid fa-bug"></i> Flaw 5: SQL Injection in Grade Analytics</h3>
                         <p class="desc">Preventing sensitive system information exposure via unhandled stack traces.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Replacing verbose system error messages with generic user messages protected internal architecture secrets. It taught us to balance user feedback with system privacy.
+                            Through the grade analytics feature, we learned how unsafe SQL queries can put student grade records at risk. This flaw helped us understand how prepared statements separate user input from SQL commands and help protect sensitive database information.
                         </div>
                     </div>
                 </div>
@@ -777,14 +788,14 @@
                 <!-- Case 6 -->
                 <div class="card">
                     <div class="video-container">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Case 6 Demo" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/eSaS0JjlpaM" title="Flaw 6: Hard-Coded Database Credentials" allowfullscreen></iframe>
                     </div>
                     <div class="card-content">
-                        <h3><i class="fa-solid fa-file-contract"></i> Case 6: Secure Logging</h3>
+                        <h3><i class="fa-solid fa-file-contract"></i> Flaw 6: Hard-Coded Database Credentials</h3>
                         <p class="desc">Enforcing audit trails without logging sensitive user credentials.</p>
                         <div class="reflection-box">
                             <strong><i class="fa-solid fa-lightbulb"></i> Reflection</strong>
-                            Sanitizing logs ensured system events remain trackable without violating data protection requirements. It proved that logging practices require security oversight.
+                            We learned that storing database usernames and passwords directly in the source code can expose sensitive credentials. This flaw helped us understand how environment variables can be used to manage database credentials more securely without hard-coding them.
                         </div>
                     </div>
                 </div>
